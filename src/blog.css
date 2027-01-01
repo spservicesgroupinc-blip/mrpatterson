@@ -47,10 +47,9 @@ body.reading-post{overflow:hidden}
 .post-copy h3 small{font:500 13px var(--mono);letter-spacing:.08em;color:var(--red);display:flex;gap:14px;align-items:center;margin-bottom:15px}
 .post-copy h3 small::after{content:"";height:1px;background:var(--rule);flex:1}
 .post-copy .ink{margin:2.2em 0;border-radius:5px}
-.post-dedication{margin:2.6em 0 0;padding:22px 26px 24px;background:#fcf3e2;border:1px solid var(--rule);border-left:4px solid var(--red);border-radius:0 8px 8px 0}
-.post-dedication span{display:block;margin-bottom:9px;font:500 12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.11em;color:var(--red)}
-.post-dedication p{margin:0;font:400 clamp(20px,1.55vw,23px)/1.5 Georgia,"Times New Roman",serif;color:#211c17;text-wrap:pretty}
-.post-copy .post-dedication p::first-letter{font:inherit;color:inherit;float:none;margin:0}
+.post-intro .post-dedication{margin:9px 0 0;font-size:14px;font-weight:400;line-height:1.55;letter-spacing:-.012em;color:#555653;text-wrap:pretty}
+.post-dedication strong{font:500 13px/1.5 var(--mono);letter-spacing:.005em;color:#a93520}
+.post-intro .post-dedication strong{margin-right:4px}
 .post-end{margin-top:38px;justify-content:space-between;border-top:2px solid #28231c;padding-top:16px}
 .post-end button{gap:6px;font-weight:600;font-size:15px;letter-spacing:-.02em;min-height:44px}
 .post-end button:hover,.post-jump:hover{color:var(--red)}
@@ -73,7 +72,6 @@ body.reading-post{overflow:hidden}
   .post-copy p{font-size:18px;line-height:1.62}
   .post-copy h3{font-size:clamp(29px,7.4vw,39px)}
   .post-copy .ink{margin-block:27px}
-  .post-dedication{margin-top:2.2em;padding:18px 18px 20px}
   .post-end button{font-size:14px}
 }
 @media(max-width:740px){
