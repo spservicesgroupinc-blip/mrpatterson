@@ -47,6 +47,17 @@ Run `npm run standalone` to also generate `The-Family-Lawyer.html` for offline v
 
 If you change the 3D layout or labels, update the fallback still and the matching clickable bounds in `usePoster()` in `src/main.js`.
 
+## Deploy to Vercel
+
+The repository includes `vercel.json`, so importing it into Vercel needs no manual build settings:
+
+- **Framework Preset:** Other
+- **Install Command:** `npm ci`
+- **Build Command:** `npm run build`
+- **Output Directory:** `dist`
+
+No environment variables are required. The build copies `assets/briefing.mp4` into `dist/assets/`, and Vercel serves it with HTTP byte-range support so seeking works. `assets/briefing.mp4` must remain a regular Git blob (not Git LFS) for the build to find it.
+
 ## Editorial notes
 
 The page attributes the estimates and proposed relationships to the supplied diagram. The reading view summarizes the argument. The **About** panel provides links to court and legislative records for the historical context. The figures do not have independent data verification.

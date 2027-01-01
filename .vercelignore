@@ -1,0 +1,11 @@
+# Vercel rebuilds the site from source (npm run build -> dist).
+# Keep local build output and portable single-file copies out of CLI uploads.
+.git
+.vercel
+node_modules
+dist
+The-Family-Lawyer.html
+Family-Law-Atlas.html
+*.log
+.DS_Store
+Thumbs.db

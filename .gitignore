@@ -4,6 +4,7 @@ dist/
 /The-Family-Lawyer.html
 .env
 .env.*
+.vercel
 *.log
 .DS_Store
 Thumbs.db
