@@ -142,7 +142,7 @@ footer .brand{font-size:19px}
   .numbers{grid-template-columns:repeat(2,1fr)}
   .hero{min-height:475px;margin:0 12px}
   h1{font-size:6.85vw}.intro{padding-left:4%;width:48%}.intro p{font-size:16px;max-width:20em}
-  .primary{padding-inline:14px;gap:10px;font-size:13px}.actions{gap:15px}
+  .primary{padding-inline:14px;gap:10px;font-size:13px}.actions{gap:15px;flex-wrap:wrap}
   .tour{font-size:13px;gap:6px}.tour>span{width:21px;height:21px}
   .scene-tools button{width:34px;height:34px}
 }
