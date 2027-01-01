@@ -45,6 +45,10 @@ function article(){
           ${image('pool','A suited attorney raises a tiny trophy in a kiddie pool outside court. A rubber duck looks unimpressed.')}
         </div>
         <div class="post-copy">${prose}
+          <aside class="post-dedication" aria-label="Special dedication">
+            <span>Special dedication</span>
+            <p>To Rex Patterson, Chris Phillips, Rachel Bullard and Jason Thompson.</p>
+          </aside>
           <div class="post-end">
             <button type="button" class="post-close">${icon('left',17)} Back to the briefing</button>
             <button type="button" class="post-up">Top ${icon('up',16)}</button>
