@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>The Family Lawyer · Who profits when families fight?</title>
+  <meta name="description" content="Explore a visual briefing on how U.S. family law reforms, courtroom decisions and the economics of running two homes connect.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect fill='white' width='48' height='48' rx='8'/%3E%3Cpath transform='translate(0 6)' d='M0 18 16 3h16l16 15H37L28 9h-8l-9 9H0Zm0 0h11l9 9h8l9-9h11L32 33H16Z'/%3E%3Ccircle cx='24' cy='24' r='6.7' fill='%23ea3722'/%3E%3C/svg%3E">
+  <style>/*STYLE*/</style>
+</head>
+<body id="overview">
+<a class="skip" href="#main">Skip to briefing</a>
+<svg style="display:none" aria-hidden="true"><symbol id="mark" viewBox="0 0 48 36">
+  <path fill="currentColor" d="M0 18 16 3h16l16 15H37L28 9h-8l-9 9H0Zm0 0h11l9 9h8l9-9h11L32 33H16Z"/>
+  <circle cx="24" cy="18" r="6.7" fill="#ea3722"/>
+</symbol></svg>
+<header class="header">
+  <a class="brand masthead" href="#overview" aria-label="The Family Lawyer — Who profits when families fight?">
+    <svg viewBox="0 0 48 36" width="44" height="33" aria-hidden="true"><use href="#mark"/></svg>
+    <span>The Family <b>Lawyer</b><small>Who profits when families fight?</small></span>
+  </a>
+  <nav id="navigation" aria-label="Main navigation">
+    <a href="#overview" aria-current="page">Overview</a>
+    <a href="#figures">Key figures</a>
+    <div class="nav-flow">
+      <button type="button" id="jump" aria-expanded="false" aria-controls="chapters">The flow <i data-icon="chevron" data-size="14"></i></button>
+      <div id="chapters" hidden></div>
+    </div>
+    <button data-about>About</button>
+  </nav>
+  <div class="header-end">
+    <a class="primary original blog-link" href="#ryans-blog" aria-haspopup="dialog" aria-controls="post-window">Ryan’s Blog <i data-icon="arrow" data-size="17"></i></a>
+    <button class="mobile-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navigation"><i data-icon="menu"></i></button>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="title">
+    <div class="intro">
+      <h1 id="title">Engineered<br><span>dissolution.</span></h1>
+      <p>How family law reshaped the American family. Trace the path from legal reforms to courtroom decisions and life at home.</p>
+      <div class="actions">
+        <a class="primary explore" href="#flow">Explore the flow <i data-icon="down" data-size="18"></i></a>
+        <button class="tour watch" data-watch aria-haspopup="dialog" aria-controls="film"><span><i data-icon="play" data-size="13"></i></span>Watch video <small>6:02</small></button>
+      </div>
+    </div>
+    <div class="stage" role="group" aria-label="Interactive 3D diagram. Select a topic to read more or drag horizontally to rotate.">
+      <canvas aria-hidden="true"></canvas>
+      <div class="targets"></div>
+      <a class="flat-link" href="#flow">Open the accessible diagram</a>
+    </div>
+    <div class="scene-tools">
+      <button id="motion" title="Pause motion" aria-label="Pause motion"><i data-icon="pause" data-size="16"></i></button>
+      <button id="expand" title="Expand diagram" aria-label="Expand diagram"><i data-icon="expand" data-size="16"></i></button>
+    </div>
+  </section>
+  <section id="figures" class="figures" aria-labelledby="figtitle">
+    <h2 id="figtitle"><span></span>Key figures from the original brief</h2>
+    <div class="numbers"></div>
+    <p class="figure-note">The brief reports these estimates without the underlying data. Select a figure for context.</p>
+  </section>
+  <section id="flow" class="flow" aria-labelledby="flowtitle">
+    <div class="flow-intro">
+      <div class="kicker">1947 <span></span> 1988</div>
+      <h2 id="flowtitle">From law to family life<span>.</span></h2>
+      <p>Follow the brief’s argument through four stages. Select any topic to see where it leads.</p>
+      <button class="tour guided" data-tour><span><i data-icon="play" data-size="13"></i></span>Play guided tour</button>
+    </div>
+    <div class="reader">
+      <div class="graph" aria-label="Flow diagram" role="group">
+        <svg class="connections" aria-hidden="true"></svg>
+        <div class="nodes"></div>
+      </div>
+      <article class="detail">
+        <div class="detail-content" aria-live="polite"></div>
+        <div class="pager"></div>
+      </article>
+    </div>
+  </section>
+</main>
+<footer><a class="brand" href="#overview"><svg width="27" height="26" aria-hidden="true"><use href="#mark"/></svg>The Family Lawyer</a><button data-source class="brief-link">Original brief</button><button data-about>About the briefing</button><a href="#overview">Back to top <i data-icon="up" data-size="16"></i></a></footer>
+<dialog id="post-window" aria-labelledby="post-title"></dialog>
+<dialog class="modal" id="modal" aria-labelledby="dialog-title">
+  <div class="modal-wrap">
+    <div class="modal-head"><span class="modal-caption" id="dialog-title"></span><button type="button" aria-label="Close dialog" data-close><i data-icon="close" data-size="19"></i></button></div>
+    <div class="modal-body"></div>
+  </div>
+</dialog>
+<dialog id="film" aria-labelledby="film-title">
+  <div class="film-head">
+    <strong id="film-title">Engineered dissolution</strong>
+    <button type="button" data-dock aria-label="Minimize video"></button>
+    <button type="button" data-dismiss aria-label="Close video" title="Close video"><i data-icon="close" data-size="19"></i></button>
+  </div>
+  <div class="film-view">
+    <div class="film-picture">
+      <video id="movie" aria-label="Engineered Dissolution video briefing" playsinline preload="none"></video>
+      <button class="film-toggle" aria-label="Play video"><i data-icon="play" data-size="24"></i></button>
+      <p role="status" hidden></p>
+    </div>
+    <div class="film-controls" role="group" aria-label="Video controls">
+      <button type="button" data-play aria-label="Play"></button>
+      <span class="film-time">0:00</span>
+      <input type="range" class="film-seek" aria-label="Seek" min="0" max="361.54" value="0" step="0.1" disabled>
+      <span class="film-end">6:02</span>
+      <button type="button" data-mute aria-label="Mute"></button>
+      <input type="range" class="film-volume" aria-label="Volume" min="0" max="1" step=".01" value="1">
+      <button type="button" data-fullscreen aria-label="Enter fullscreen"></button>
+    </div>
+  </div>
+</dialog>
+<template id="jpeg"><img width="2550" height="3300" src="BRIEF_RESOURCE" alt="Engineered Dissolution, the original one-page briefing on the American family. An interactive text version appears in the flow section."></template>
+<script>/*CODE*/</script>
+</body>
+</html>
